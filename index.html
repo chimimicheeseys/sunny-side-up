@@ -146,22 +146,150 @@ html {
 </div>
 
 
-<section id="memories">
-  <h2 class="section-title">♡ memories ♡</h2>
-  <div class="note">
-    almost four months of quietly liking someone,
-    collecting little moments, finding meaning in
-    the smallest interactions, and hoping that
-    maybe, just maybe, there was something more.
 
-    then came the words i had kept to myself for
-    so long. i finally told you, without expecting
-    anything in return. i just wanted you to know.
+<section id="memories" style="
+  background:#fff9e9;
+  padding:55px 18px;
+  text-align:center;
+">
+  <h2 class="section-title">♡ little pieces of you ♡</h2>
 
-    some memories are still sweet, even when
-    remembering them isn't always easy.
+  <p style="color:#a4875c;margin-bottom:25px;">
+    some things are worth keeping close.
+    tap a card to open it ☁️
+  </p>
+
+  <div class="memory-grid">
+
+    <button class="memory-card" onclick="flipCard(this)">
+      <span class="front">
+        <span class="emoji">☁️</span>
+        <strong>the little moments</strong>
+        <small>tap to open ♡</small>
+      </span>
+      <span class="back">
+        The ordinary moments that somehow
+        became some of my favorite memories.
+      </span>
+    </button>
+
+    <button class="memory-card" onclick="flipCard(this)">
+      <span class="front">
+        <span class="emoji">⭐</span>
+        <strong>things i'll remember</strong>
+        <small>tap to open ♡</small>
+      </span>
+      <span class="back">
+        The little details about you that
+        I noticed without even trying.
+      </span>
+    </button>
+
+    <button class="memory-card" onclick="flipCard(this)">
+      <span class="front">
+        <span class="emoji">💌</span>
+        <strong>words i never said</strong>
+        <small>tap to open ♡</small>
+      </span>
+      <span class="back">
+        There were so many things I wanted
+        to tell you. Some made it into words,
+        others stayed quietly with me.
+      </span>
+    </button>
+
+    <button class="memory-card" onclick="flipCard(this)">
+      <span class="front">
+        <span class="emoji">🍮</span>
+        <strong>if only you knew</strong>
+        <small>tap to open ♡</small>
+      </span>
+      <span class="back">
+        You were someone I genuinely liked.
+        More than my little hints could ever
+        explain.
+      </span>
+    </button>
+
   </div>
 </section>
+
+<style>
+.memory-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  max-width:450px;
+  margin:auto;
+}
+
+.memory-card {
+  min-height:180px;
+  border:1px solid #f0dfb4;
+  border-radius:18px;
+  padding:16px 10px;
+  background:#fff0bd;
+  color:#79572e;
+  font-family:Georgia,serif;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  transition:background .3s, transform .3s;
+}
+
+.memory-card:active {
+  transform:scale(.97);
+}
+
+.memory-card .front,
+.memory-card .back {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+
+.memory-card .back {
+  display:none;
+  font-size:14px;
+  line-height:1.8;
+}
+
+.memory-card .emoji {
+  font-size:35px;
+}
+
+.memory-card strong {
+  font-size:15px;
+}
+
+.memory-card small {
+  font-size:11px;
+  color:#a4875c;
+}
+
+.memory-card.open .front {
+  display:none;
+}
+
+.memory-card.open .back {
+  display:flex;
+}
+
+.memory-card.open {
+  background:#fffdf5;
+}
+</style>
+
+<script>
+function flipCard(card) {
+  card.classList.toggle('open');
+}
+</script>
+
 
 
 
